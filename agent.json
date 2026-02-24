@@ -1,0 +1,22 @@
+{
+  "name": "typescript-fastify-agent",
+  "version": "1.0.0",
+  "description": "TypeScript Fastify agent with type safety and high performance",
+  "framework": "fastify",
+  "language": "typescript",
+  "entryPoint": "dist/index.js",
+  "port": 8000,
+  "docker": {
+    "baseImage": "node:20-alpine"
+  },
+  "config": {
+    "systemPrompt": "You are a helpful AI assistant.",
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "maxTokens": 2048
+  },
+  "healthCheck": {
+    "path": "/health",
+    "port": 8000
+  }
+}
